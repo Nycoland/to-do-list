@@ -28,7 +28,7 @@ if (isset($_POST['adicionar'])) {
 }
 
 // Marcar como concluída/pendente
-
+    
 if (isset($_POST['toggle_concluida'])) {
     $id = $_POST['tarefa_id'];
     $status = $_POST['status_atual'] == 0 ? 1 : 0;

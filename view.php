@@ -180,8 +180,8 @@ button[name="remover"]:hover {
 
     <h2>Adicionar Nova Tarefa</h2>
     <form method="POST">
-        <input type="text" name="nova_tarefa" placeholder="Digite sua nova tarefa" required size="40">
-        <button type="submit" name="adicionar">Adicionar</button>
+        <input type="text" name="nova_tarefa" placeholder="Digite sua nova tarefa" required size="40" id="campo_nova_tarefa">
+        <button type="submit" name="adicionar" id="submit_nova_tarefa">Adicionar</button>
     </form>
 
     <h2>Minhas Tarefas (Total: <?php echo count($tarefas); ?>)</h2>
@@ -198,14 +198,14 @@ button[name="remover"]:hover {
                     <form method="POST">
                         <input type="hidden" name="tarefa_id" value="<?php echo $tarefa['id']; ?>">
                         <input type="hidden" name="status_atual" value="<?php echo $tarefa['concluida']; ?>">
-                        <button type="submit" name="toggle_concluida">
+                        <button type="submit" name="toggle_concluida" id="concluir-<?php echo $tarefa['id']; ?>">
                             <?php echo $tarefa['concluida'] ? '🔄 Reabrir' : '✅ Concluir'; ?>
                         </button>
                     </form>
                     
                     <form method="POST">
-                        <input type="hidden" name="tarefa_id" value="<?php echo $tarefa['id']; ?>">
-                        <button type="submit" name="remover" style="color: white;">🗑️ Excluir</button>
+                        <input type="hidden" name="tarefa_id" value="<?php echo $tarefa['id']; ?>" >
+                        <button type="submit" name="remover" style="color: white;" id="excluir-<?php echo $tarefa['id']; ?>">🗑️ Excluir</button>
                     </form>
                 </div>
             </div>

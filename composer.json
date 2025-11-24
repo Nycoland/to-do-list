@@ -1,0 +1,15 @@
+{
+    "name": "annek/to-do-list",
+    "autoload": {
+        "psr-4": {
+            "Annek\\ToDoList\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Aenn",
+            "email": "annekarol.oliveirabatista@gmail.com"
+        }
+    ],
+    "require": {}
+}
